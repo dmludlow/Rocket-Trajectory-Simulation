@@ -1,0 +1,14 @@
+# MATLAB autosave and temp files
+*.asv
+*.slxc
+*.mex*
+*.log
+*.mat.dep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large files/Archives
+TrajectorySim.zip
+trajectory_360.gif
